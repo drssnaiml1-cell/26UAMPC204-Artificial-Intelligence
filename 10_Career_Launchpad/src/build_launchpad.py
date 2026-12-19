@@ -66,6 +66,11 @@ def skill_svg():
     P.append(f'<text x="60" y="{H-22}" font-family="{F}" font-size="13" fill="#D9E2F3" class="in" style="animation-delay:4.2s">Target competency levels for a student who completes all labs, assignments and the mini-project. Evidence column shows where each skill is demonstrated.</text>')
     P.append("</svg>")
     open(os.path.join(ROOT, "assets", "skill_outcome_animated.svg"), "w").write("\n".join(P))
+    # AlgoProfessor letterhead style: ivory paper, gold waves and 3D blocks (tools/letterhead_style.py)
+    import sys
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    from letterhead_style import restyle
+    restyle(os.path.join(ROOT, "assets", "skill_outcome_animated.svg"))
 
 # ======================================================================= handbook (LaTeX)
 def handbook():

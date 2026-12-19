@@ -37,39 +37,7 @@
 
 ## 📘 Syllabus
 
-```mermaid
-mindmap
-  root((Artificial<br/>Intelligence<br/>26UAMPC204))
-    Unit I Agents
-      History and Turing Test
-      Foundations and applications
-      PEAS and task environments
-      Five agent architectures
-      Problem formulation and state space
-    Unit II Search
-      BFS DFS DLS IDS UCS Bidirectional
-      Greedy Best-First and A*
-      Hill Climbing SA GA
-      Minimax and Alpha-Beta
-      CSP and arc consistency
-    Unit III Knowledge
-      Propositional logic
-      First-order logic
-      Unification and chaining
-      Resolution
-      Semantic nets frames ontologies
-    Unit IV Planning and Uncertainty
-      STRIPS and POP
-      Probability and Bayes
-      Bayesian networks
-      Fuzzy logic
-    Unit V Learning and Applications
-      Supervised unsupervised RL
-      Decision trees and perceptron
-      Expert systems
-      NLP vision robotics
-      AI ethics
-```
+<p align="center"><img src="assets/course_mindmap.svg" alt="Syllabus at a glance: five units, from intelligent agents, search, knowledge and planning under uncertainty to learning systems and AI ethics, with the topics of each unit" width="100%"></p>
 
 <details open>
 <summary><b>🟦 UNIT I — Introduction to AI and Intelligent Agents</b> &nbsp;·&nbsp; <code>06 Hrs</code> &nbsp;·&nbsp; <code>CO204.1</code></summary>
@@ -174,36 +142,11 @@ mindmap
 
 ## 🧭 Learning pathway
 
-```mermaid
-flowchart LR
-    classDef unit fill:#0B1F4B,stroke:#C9A227,stroke-width:2px,color:#FFFFFF
-    classDef lab fill:#F6EBC8,stroke:#C9A227,color:#0B1F4B
-    classDef out fill:#2E7D32,stroke:#C9A227,color:#FFFFFF
-    U1["Unit I<br/>Agents &amp; State Spaces"]:::unit --> U2["Unit II<br/>Search, Games &amp; CSPs"]:::unit
-    U2 --> U3["Unit III<br/>Logic &amp; Knowledge"]:::unit
-    U3 --> U4["Unit IV<br/>Planning &amp; Uncertainty"]:::unit
-    U4 --> U5["Unit V<br/>Learning &amp; Expert Systems"]:::unit
-    U1 -.-> E1["Exp 1 · BFS / DFS"]:::lab
-    U2 -.-> E2["Exp 2–5 · A*, Hill Climbing,<br/>Minimax, CSP"]:::lab
-    U3 -.-> E3["Exp 6–7 · Inference,<br/>Unification &amp; Resolution"]:::lab
-    U4 -.-> E4["Exp 8 · Bayes &amp;<br/>Bayesian Network"]:::lab
-    U5 -.-> E5["Exp 9–10 · Decision Tree,<br/>Expert System &amp; Chatbot"]:::lab
-    U5 ==> J["🎓 Job-ready AI skills<br/>+ GitHub portfolio"]:::out
-```
+<p align="center"><img src="assets/unit_flow.svg" alt="From units to job-ready skills: Units I to V in order, each with its laboratory experiments, leading to job-ready AI skills and a GitHub portfolio" width="100%"></p>
 
 ### 🗓️ Suggested 15-week teaching plan
 
-```mermaid
-timeline
-    title 26UAMPC204 — semester at a glance (2 lecture hrs + 2 lab hrs per week)
-    Weeks 1–3   : Unit I — agents, PEAS, state spaces : Lab Exp 1 BFS / DFS : Assignment 1 released
-    Weeks 4–6   : Unit II — uninformed, A*, local search, games, CSP : Lab Exp 2–5 : Assignment 2
-    Weeks 7–8   : Unit III (first half) — propositional and first-order logic : Lab Exp 6 : CIA-1 (Units I, II, III-a)
-    Week 9      : Unit III (second half) — unification, chaining, resolution, ontologies : Lab Exp 7 : Assignment 3
-    Weeks 10–12 : Unit IV — STRIPS, POP, Bayes, Bayesian networks, fuzzy logic : Lab Exp 8 : Assignment 4
-    Weeks 13–15 : Unit V — decision trees, perceptron, expert systems, applications, ethics : Lab Exp 9–10 : Assignment 5 and CIA-2
-    After week 15 : Model practical exam : End Laboratory Assessment (MCQ + scenario-based practical)
-```
+<p align="center"><img src="assets/semester_timeline.svg" alt="Semester at a glance: fifteen weeks of theory, lab experiments and assessments, then the model practical exam and the end laboratory assessment" width="100%"></p>
 
 ---
 
@@ -253,13 +196,7 @@ timeline
 
 ## 📊 Assessment
 
-```mermaid
-pie showData
-    title Assessment scheme (100 marks)
-    "Progressive Theory — CIA Exam (T)" : 50
-    "Progressive Lab — LA" : 20
-    "End Lab Assessment — ELA" : 30
-```
+<p align="center"><img src="assets/assessment_pie.svg" alt="Assessment scheme, 100 marks: progressive theory CIA exam 50, progressive lab 20, end lab assessment 30" width="100%"></p>
 
 <details>
 <summary><b>Teaching, learning and assessment (TLA) scheme</b></summary>
@@ -435,21 +372,7 @@ Artificial Intelligence · Journal of Artificial Intelligence Research · Journa
 | **Research starter** | One research idea with gap statement and baseline (08_Research_Ideas) |
 | **Interview readiness** | 75 practised questions and 10 solved coding problems |
 
-```mermaid
-journey
-    title Student journey through 26UAMPC204
-    section Foundations
-      Formulate problems with PEAS: 4: Student
-      Code BFS, DFS and A*: 5: Student
-    section Reasoning
-      Build games and CSP solvers: 4: Student
-      Prove with logic and resolution: 3: Student
-      Reason with Bayes and fuzzy logic: 4: Student
-    section Launch
-      Ship expert system or chatbot: 5: Student
-      Enter a hackathon: 5: Student, Team
-      Start a research idea: 4: Student, Faculty
-```
+<p align="center"><img src="assets/student_journey.svg" alt="Student journey: expected confidence from 1 to 5 at each step, from formulating problems with PEAS to shipping an expert system, entering a hackathon and starting a research idea" width="100%"></p>
 
 🎞️ Last-class deck: [Course_Finale_Skill_Outcome.pptx](02_PPT/Course_Finale_Skill_Outcome.pptx) ([PDF](02_PPT/pdf/Course_Finale_Skill_Outcome.pdf)) · 🪪 Skill passport for faculty sign-off: [AI_Career_Launchpad.pdf](10_Career_Launchpad/AI_Career_Launchpad.pdf)
 
